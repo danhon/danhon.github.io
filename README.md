@@ -14,7 +14,7 @@ Dan Hon is Principal and founder at Very Little Gravitas, a strategy consultancy
 
 ### Contact
 
-Dan is on Bluesky ([@danhon.com](https://bsky.app/profile/danhon.com)) and Mastodon (<a rel="me" href="https://dan.mastohon.com/@danhon">danhon@dan.mastohon.com</a>), and can be contacted by email at [dan@verylittlegravitas.com](mailto:dan@verylittlegravitas.com]) and on Signal at [@danhon.1701](https://signal.me/#eu/slutAY-W6uEBd-55JU-tzuzJcQHhh2abIgVKEgO1zcB58DMLb11Da6p0AxqgyCVe). 
+Dan is on Bluesky ([@danhon.com](https://bsky.app/profile/danhon.com))  and can be contacted by email at [dan@verylittlegravitas.com](mailto:dan@verylittlegravitas.com]) and on Signal at [@danhon.1701](https://signal.me/#eu/slutAY-W6uEBd-55JU-tzuzJcQHhh2abIgVKEgO1zcB58DMLb11Da6p0AxqgyCVe). 
 
 His iMessage public verification code is:
 
