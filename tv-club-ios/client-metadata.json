@@ -1,0 +1,11 @@
+{
+  "client_id": "https://about.danhon.com/tv-club-ios/client-metadata.json",
+  "client_name": "TV Club for iPhone",
+  "application_type": "native",
+  "redirect_uris": ["com.danhon.about:/tv-club-ios/oauth"],
+  "scope": "atproto space:com.verylittlegravitas.media.clubspace?skey=neuromancer&collection=com.verylittlegravitas.media.clubpost&action=read&authority=did%3Aplc%3Aokcllivvkleedwsmroggepzd",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
